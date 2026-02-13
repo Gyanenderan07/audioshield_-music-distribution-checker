@@ -1,0 +1,5 @@
+{
+  "name": "AudioShield: Music Distribution Checker",
+  "description": "A professional-grade music analysis tool that checks your tracks against industry standards for Spotify, YouTube, Apple Music, and Instagram using Web Audio API and Gemini AI.",
+  "requestFramePermissions": []
+}
